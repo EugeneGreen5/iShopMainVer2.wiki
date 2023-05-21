@@ -57,6 +57,55 @@
 Если перейти в корзину то появится следующая страница (изображено на рисунке 4).
 ![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/9e16ba80-d0a2-4c94-a00d-26c1db3dc7b4)
 Рисунок 4 - страница корзины
+* ![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/c1a92ea0-1d18-4326-842a-e9a089613b8d) - уменьшение количества товаров
+* ![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/ae1bcaed-3cf6-464e-89ed-16e63bce5862) - увеличение количества товаров
+* ![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/9c752939-4c36-46f2-9944-8ef19ce04ae4) - убрать выбранный товар с корзины
+* ![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/63849bc9-678e-49ff-bc6e-6723de296863) - перейти на страницу оформления заказа
+Если перейти к оформлению заказа, то появиться следующая страница (изображено на рисунке 5).
+![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/383a93e4-a6e8-4d75-8876-96334a3126fe)
+Рисунок 5 - Страница оформления заказа
+* ![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/13cc52be-f563-49e4-905b-fd6bc485099d) - поле ввода адреса доставки
+* ![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/c526d46e-4e37-4d0d-8e02-b7b61fb84f2c) - поле ввода ФИО получателя заказа
+* ![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/354edf21-1a5a-41eb-b189-e2932840cb8b) - подтверждение заказа
+
+Если пользователь решит ознакомится с брендом и нажмет на кнопку "о нас", то перейдет на следующую страницу (изображено на рисунке 6).
+![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/752550b0-147f-41d5-80bb-98baaf5f7a92)
+Рисунок 6 - Страница "о нас"
+
+Если пользователь выберет одну из категории товаров, то перейдет на следующую страницу (изображено на рисунке 7)
+![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/200fd1e3-7b33-409d-99bd-6d36c13ffbf7)
+Рисунок 7 - Страница категории товара
+
+Если пользователь нажмет на иконку одного из товаров, то перейдет к следующей странице (изображено на рисунке 8).
+![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/ad343bc7-2214-4f24-87be-6e61de936c31)
+Рисунок 8 - Страница подробного описания товара
+* ![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/eed43ad8-18b9-4da0-a2a5-2384e6307c52) - переход на положение страницы, содержащее краткий обзор на товар
+* ![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/e39e05e2-3c47-4e39-9eac-be1b164a011b) - переход на положение страницы, содержащее характеристики товара
+
+При переходе на страницу профиля, появится следующая страница (изображено на рисунке 9).
+![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/db546dee-a198-4162-8682-8d0aad06323d)
+Рисунок 9 - Страница профиля пользователя
+* ![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/9c8b8320-5975-41d6-b442-6fd4ea3aa01c) - редактирования профиля
+* ![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/55c114d6-e48f-40ea-ae95-641b30ad9785) - выход из аккаунта
+* ![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/65042acc-835c-49a5-8ddb-0eab822931b7) - переход на вкладку "Избранное"
+* ![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/b777872f-cbf9-4655-9163-16ec5d1d091f) - переход на вкладку "Новые поступления"
+* ![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/6b8a112e-7412-4099-9aba-8c70177f3a40) - переход на вкладку "История покупок"
+
+Если пользователь нажмет на кнопку редактирования профиля, то перейдет на следующую страницу (изображено на рисунке 10).
+![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/4f615d57-494e-4feb-a67f-ec4b647d9cac)
+Рисунок 10 - Страница редактирования профиля
+* ![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/aad75ba0-a727-4126-a532-08334eb14bf8) - кнопка сохранения измененных данных
+* ![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/b65a3a39-c663-4635-98c1-98e6ceaaca9d) - кнопка сохранения изменного пароля
+
+После нажатия на кнопку "История покупок", пользователь перейдет на следующую страницу (изображено на рисунке 11).
+![image](https://github.com/EugeneGreen5/iShopMainVer2/assets/89923159/009a6866-6e06-46e5-820d-cde833372b7c)
+Рисунок 11 - Страница истории покупок
+
+
+
+
+
+
 
 
 
